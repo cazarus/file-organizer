@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+file_analysis.json
+.DS_Store
+*.log
